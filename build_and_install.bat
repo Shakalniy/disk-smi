@@ -3,7 +3,7 @@ chcp 65001 >nul
 setlocal EnableDelayedExpansion
 
 echo ============================================================
-echo   Сборка disk-smi v2.1.0 и установка в C:\custom_scripts\disk-smi
+echo   Сборка disk-smi v2.1.0 и установка в %LOCALAPPDATA%\Programs\disk-smi
 echo ============================================================
 echo.
 
@@ -49,7 +49,7 @@ echo.
 echo [OK] Успешно собрано: %CD%\dist\disk-smi.exe
 echo.
 
-set "INSTALL_DIR=C:\custom_scripts\disk-smi"
+set "INSTALL_DIR=%LOCALAPPDATA%\Programs\disk-smi"
 set /p DO_INSTALL="Обновить %INSTALL_DIR% и проверить PATH пользователя? [Y/n]: "
 if /i "!DO_INSTALL!"=="n" goto :cleanup
 
